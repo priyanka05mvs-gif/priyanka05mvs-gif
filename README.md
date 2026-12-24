@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Priyanka! 👋
 
-<!--
-**priyanka05mvs-gif/priyanka05mvs-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Python Developer | Web Development Enthusiast
 
-Here are some ideas to get you started:
+I'm a passionate IT fresher who enjoys learning new technologies and building practical projects. I'm currently improving my programming and development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technical Skills
+- Python
+- HTML & CSS
+- JavaScript
+- MySQL
+- Git & GitHub
+
+### 🚀 My Projects
+- **[Automated News Scraper](https://github.com/priyanka05mvs-gif/automated-news-scraper)** – A Python-based news scraper using RSS, BeautifulSoup and MySQL.
+
+### 🌱 Currently Learning
+- Python Development
+- Full Stack Development
+- Database Management
+
+### 🤝 Connect With Me
+- [LinkedIn](https://www.linkedin.com/in/priyanka3003)
+- [GitHub](https://github.com/priyanka05mvs-gif)
+
+*Learning, building, and growing every day!*
